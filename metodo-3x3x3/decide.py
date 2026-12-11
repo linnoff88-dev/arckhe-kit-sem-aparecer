@@ -8,7 +8,7 @@ Cada parte só é comparada entre versões em que as OUTRAS duas partes são igu
 - Meio (M1, M2, M3):     pelo pct_assistido, com a mesma abertura e o mesmo final
 - Final (F1, F2, F3):    pelos comentarios, com a mesma abertura e o mesmo meio
 Só entram as linhas com a métrica preenchida. Aceita vírgula ou ponto como decimal.
-Python 3, só biblioteca padrão. Kit Divulgue sem Aparecer (INEMA, licença MIT).
+Python 3, só biblioteca padrão. Kit Divulgue sem Aparecer (ARCKHÉ AI, licença MIT).
 """
 
 import csv

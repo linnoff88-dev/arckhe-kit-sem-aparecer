@@ -1,12 +1,12 @@
 # Kit Divulgue sem Aparecer
 
-[![Kit Divulgue sem Aparecer](guia/assets/banner.jpg)](https://inematds.github.io/kit-sem-aparecer/guia/)
+[![Kit Divulgue sem Aparecer](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/guia/)
 
-**Você tem vergonha de aparecer em vídeo, ou simplesmente não quer, e mesmo assim precisa divulgar o seu trabalho? Este kit mostra como fazer vídeos curtos sem mostrar o rosto: com a sua voz, com as suas mãos, com um avatar ou com uma versão digital sua, e um método para descobrir qual começo de vídeo segura a atenção.** Kit grátis do INEMA: 4 caminhos para escolher, 6 roteiros de reel, 20 ganchos, a série "responde comentário" e o método 3×3×3 com um script que monta 27 versões do mesmo vídeo para você testar.
+**Você tem vergonha de aparecer em vídeo, ou simplesmente não quer, e mesmo assim precisa divulgar o seu trabalho? Este kit mostra como fazer vídeos curtos sem mostrar o rosto: com a sua voz, com as suas mãos, com um avatar ou com uma versão digital sua, e um método para descobrir qual começo de vídeo segura a atenção.** Kit grátis do ARCKHÉ AI: 4 caminhos para escolher, 6 roteiros de reel, 20 ganchos, a série "responde comentário" e o método 3×3×3 com um script que monta 27 versões do mesmo vídeo para você testar.
 
 🎬 Vídeo: https://www.youtube.com/watch?v=tjZMGNqacrs
 
-📖 Guia: https://inematds.github.io/kit-sem-aparecer/guia/
+📖 Guia: https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/guia/
 
 🛠️ Construir a esteira do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
@@ -32,7 +32,7 @@ Para quem precisa divulgar um trabalho e trava na hora de ligar a câmera: dono 
 
 ## Como usar em 5 passos
 
-1. **Baixe o kit.** Botão verde "Code" → "Download ZIP" no GitHub, ou `git clone https://github.com/inematds/kit-sem-aparecer`.
+1. **Baixe o kit.** Botão verde "Code" → "Download ZIP" no GitHub, ou `git clone https://github.com/linnoff88-dev/arckhe-kit-sem-aparecer`.
 2. **Escolha o seu caminho.** Leia `caminhos/escolha-seu-caminho.md` e fique com um dos 4 para começar.
 3. **Escreva o primeiro roteiro.** Pegue um dos 6 modelos de `roteiros/`, troque os campos `[assim]` pelo seu caso e escolha um gancho em `roteiros/ganchos.md`.
 4. **Teste qual abertura segura a atenção.** Escreva 3 aberturas, 3 meios e 3 finais e rode `python3 metodo-3x3x3/combina.py aberturas.txt meios.txt finais.txt --saida minhas-versoes`. Publique as versões e anote as métricas na planilha.
@@ -44,7 +44,7 @@ Para quem precisa divulgar um trabalho e trava na hora de ligar a câmera: dono 
 
 | # | Passo | Comando ou onde | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/kit-sem-aparecer` | 🧠 |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-kit-sem-aparecer` | 🧠 |
 | 2 | Escolher o caminho (voz, mãos, avatar de foto ou gêmeo digital) | `caminhos/escolha-seu-caminho.md` | 🧠 |
 | 3 | Escrever 3 aberturas, 3 meios e 3 finais | `roteiros/ganchos.md` + `roteiros/` → `aberturas.txt`, `meios.txt`, `finais.txt` | 🧠 |
 | 4 | Gerar as 27 combinações, os roteiros e a planilha | `python3 metodo-3x3x3/combina.py aberturas.txt meios.txt finais.txt --saida minhas-versoes` | ⚙️ |
@@ -68,16 +68,16 @@ Avatar e voz com IA tiram a vergonha da câmera do caminho; **eles não constroe
 
 ## Cursos e kits relacionados
 
-Para aprofundar, de graça, no INEMA:
+Para aprofundar, de graça, no ARCKHÉ AI:
 
-- **Avatares, Lip Sync e Motion Control** (escolher o caminho, gravar a referência, voz, primeiro apresentador, série): https://inematds.github.io/curso-avatares-ia/
-- **Kit Apareça no Google e no ChatGPT:** https://inematds.github.io/kit-apareca-nas-ias/guia/
-- **Kit Quanto Cobrar:** https://inematds.github.io/kit-quanto-cobrar/guia/
-- **Kit Prompt Fotógrafo:** https://inematds.github.io/kit-prompt-fotografo/guia/
-- **Desafio 30 Dias:** https://inematds.github.io/desafio-30-dias/guia/
+- **Avatares, Lip Sync e Motion Control** (escolher o caminho, gravar a referência, voz, primeiro apresentador, série): https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/curso-avatares-ia/
+- **Kit Apareça no Google e no ChatGPT:** https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/guia/
+- **Kit Quanto Cobrar:** https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/guia/
+- **Kit Prompt Fotógrafo:** https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/guia/
+- **Desafio 30 Dias:** https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/guia/
 
-Tudo aberto e gratuito em [inema.club](https://inema.club).
+Tudo aberto e gratuito em [arckhe](https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer).
 
 ## Licença
 
-MIT, © 2026 INEMA. Use, adapte e compartilhe à vontade. Veja [LICENSE](LICENSE).
+MIT, © 2026 ARCKHÉ AI. Use, adapte e compartilhe à vontade. Veja [LICENSE](LICENSE).

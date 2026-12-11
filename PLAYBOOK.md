@@ -53,7 +53,7 @@ minha-esteira/
 **Objetivo:** ter a esteira montada em 1 minuto.
 
 ```bash
-git clone https://github.com/inematds/kit-sem-aparecer
+git clone https://github.com/linnoff88-dev/arckhe-kit-sem-aparecer
 mkdir -p minha-esteira/{textos,roteiros,modulos,versoes,medicao}
 cp kit-sem-aparecer/metodo-3x3x3/{combina.py,monta.sh,decide.py} minha-esteira/
 cd minha-esteira
@@ -68,7 +68,7 @@ cd minha-esteira
 Comece copiando o exemplo do kit e trocando pelo seu tema:
 
 ```bash
-cp ../kit-sem-aparecer/exemplos/entrada/*.txt textos/
+cp ../arckhe-kit-sem-aparecer/exemplos/entrada/*.txt textos/
 ```
 
 Formato de cada arquivo: 3 blocos separados por uma linha que tem só `---`; linhas com `#` são comentários. Regras:
@@ -198,4 +198,4 @@ Em 3 semanas você tem a abertura, o meio e o final vencedores de um tema.
 
 - **Série "responde comentário":** cada pergunta boa vira um 3×3×3 (veja [`serie/responde-comentario.md`](serie/responde-comentario.md)).
 - **Outros formatos:** o método vale para anúncio, capa de vídeo longo e até título de e-mail. Troque os pedaços e mantenha a planilha.
-- **Aprofundar o avatar:** curso gratuito **Avatares, Lip Sync e Motion Control**, https://inematds.github.io/curso-avatares-ia/ (Aula 12 — Organize quatro episódios e audite a entrega).
+- **Aprofundar o avatar:** curso gratuito **Avatares, Lip Sync e Motion Control**, https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/curso-avatares-ia/ (Aula 12 — Organize quatro episódios e audite a entrega).

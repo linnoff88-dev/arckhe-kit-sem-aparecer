@@ -8,7 +8,7 @@ O `combina.py` rodado de verdade em **07/12/2026, 00:24** (horário de Brasília
 |---|---|
 | [`entrada/aberturas.txt`](entrada/aberturas.txt) | A1 produto ("Divulgue sem Aparecer: um kit grátis…"), A2 contrário ("Pare de adiar o vídeo…"), A3 pergunta que cutuca ("Quantos vídeos você já deixou de gravar…") |
 | [`entrada/meios.txt`](entrada/meios.txt) | M1 os 4 caminhos, M2 roteiros e série, M3 o método 3×3×3 |
-| [`entrada/finais.txt`](entrada/finais.txt) | F1, F2 e F3: três perguntas de verdade + "o kit está grátis no inema.club, direto na internet" |
+| [`entrada/finais.txt`](entrada/finais.txt) | F1, F2 e F3: três perguntas de verdade + "o kit está grátis no arckhe, direto na internet" |
 
 ## Comando
 

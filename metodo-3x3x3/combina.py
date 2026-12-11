@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""combina.py — método 3×3×3 do Kit Divulgue sem Aparecer (INEMA, licença MIT).
+"""combina.py — método 3×3×3 do Kit Divulgue sem Aparecer (ARCKHÉ AI, licença MIT).
 
 Recebe 3 arquivos de texto (aberturas, meios, finais), cada um com 3 blocos,
 e monta as 27 combinações: 3 aberturas × 3 meios × 3 finais.

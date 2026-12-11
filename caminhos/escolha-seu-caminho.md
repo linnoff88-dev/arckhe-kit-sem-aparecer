@@ -117,7 +117,7 @@ Avatar e voz com IA tiram a vergonha da câmera do caminho. Eles não constroem 
 
 ## Para aprofundar
 
-O curso gratuito **Avatares, Lip Sync e Motion Control** (https://inematds.github.io/curso-avatares-ia/) aprofunda os caminhos 3 e 4:
+O curso gratuito **Avatares, Lip Sync e Motion Control** (https://linnoff88-dev.github.io/arckhe-kit-sem-aparecer/curso-avatares-ia/) aprofunda os caminhos 3 e 4:
 - **Aula 1 — Escolha quem apresenta e por qual caminho:** foto animada × gêmeo digital, identidade real ou personagem.
 - **Aula 2 — Grave uma referência que a ferramenta consiga ler:** como gravar o vídeo de referência.
 - **Aulas 4 e 5 — Escolha a voz pelo áudio que você ouviu / Prepare sua própria voz para clonagem.**

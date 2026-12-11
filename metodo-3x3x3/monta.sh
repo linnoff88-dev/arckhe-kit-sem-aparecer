@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# monta.sh — junta os 9 pedaços do método 3×3×3 nas 27 versões (Kit Divulgue sem Aparecer, INEMA, MIT).
+# monta.sh — junta os 9 pedaços do método 3×3×3 nas 27 versões (Kit Divulgue sem Aparecer, ARCKHÉ AI, MIT).
 #
 # Uso:  bash monta.sh <pasta-dos-modulos> <planilha.csv> <pasta-de-saida>
 #   <pasta-dos-modulos>  tem A1.mp4 A2.mp4 A3.mp4 M1.mp4 M2.mp4 M3.mp4 F1.mp4 F2.mp4 F3.mp4
